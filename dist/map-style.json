@@ -1,0 +1,51 @@
+{
+  "version": 8,
+  "name": "Turing Grounds / local field",
+  "sources": {
+    "site-zones": {
+      "type": "geojson",
+      "data": "/demo-compartments.geojson"
+    },
+    "site-network": {
+      "type": "geojson",
+      "data": "/demo-paths.geojson"
+    }
+  },
+  "layers": [
+    {
+      "id": "paper",
+      "type": "background",
+      "paint": {
+        "background-color": "#F2F0EA"
+      }
+    },
+    {
+      "id": "zone-fills",
+      "type": "fill",
+      "source": "site-zones",
+      "paint": {
+        "fill-color": "#DED8C9",
+        "fill-opacity": 0.05
+      }
+    },
+    {
+      "id": "zone-outlines",
+      "type": "line",
+      "source": "site-zones",
+      "paint": {
+        "line-color": "#8A8F88",
+        "line-width": 0.5,
+        "line-opacity": 0.35
+      }
+    },
+    {
+      "id": "base-network",
+      "type": "line",
+      "source": "site-network",
+      "paint": {
+        "line-color": "#9ba493",
+        "line-width": 1
+      }
+    }
+  ]
+}
